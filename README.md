@@ -34,4 +34,11 @@ In order to achieve the aim, the following objectives must be met:
 ### Bottom line
 - The business has been growing over the last 6 months, but revenue is heavily concentrated in one store, one customer segment, and specific time windows, the recommendations aim to diversify and spread that performance more evenly.
 
+Dashboard links
+- Lovable
+https://bright-coffee-sales.lovable.app
+- Data Studio
+https://datastudio.google.com/s/uIepTuCtw_Q
+
+
 
